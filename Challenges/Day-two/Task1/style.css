@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    margin: 5%;
+}
+@font-face {
+  font-family: "h1Font";
+  src: url("Font/young-serif/YoungSerif-Regular.ttf") format("truetype");
+}
+.image img{
+    width: 100%;
+    border-radius: 20px;
+}
+.omlet h1{
+    margin-top: 30px;
+    font-family:"h1Font";
+    font-size: 70px;
+}
+.omlet p{
+    color: rgb(117, 116, 116);
+    font-size: 25px;
+    line-height: 1.7 ;
+      margin-top: 30px;
+}
+
+ .prep {
+    background-color: rgb(254, 239, 248);
+    border-radius: 20px;
+    padding: 25px;          
+     margin-top: 60px;        
+}
+
+
+.prep h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: rgb(81, 2, 88);
+}
+
+
+.prep ul {
+    padding-left: 20px;     
+    margin: 0;
+}
+
+
+.prep ul li {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(86, 52, 52);
+}
+
+
+.prep span {
+    font-weight: bold;
+    color: rgb(55, 21, 21);
+}
+
+ .Ingred {
+   
+    padding: 25px;          
+     margin-top: 60px;        
+}
+
+
+.Ingred h2 {
+    margin-bottom: 15px;
+    font-size: 60px;
+    color: rgb(120, 77, 77);
+    font-family: "h1Font";
+}
+.Ingred ul {
+    padding-left: 20px;     
+    margin: 0;
+}
+
+
+.Ingred ul li {
+    margin-bottom: 12px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(86, 52, 52);
+}
+ .inst {
+   
+    padding: 30px;          
+     margin-top: 50px;        
+}
+.inst h2 {
+    margin-bottom: 15px;
+    font-size: 60px;
+    color: rgb(120, 77, 77);
+    font-family: "h1Font";
+}
+.inst ol {
+    padding-left: 20px;     
+    margin: 0;
+}
+
+
+.inst ol li {
+    margin-bottom: 15px;
+    font-size: 25px;
+    line-height: 1.6;
+    color: rgb(102, 95, 95);
+   
+}
+
+.inst span {
+    font-weight: bold;
+    color: rgb(120, 77, 77);
+    
+}
+
+.nutrition {
+    margin-top: 60px;
+}
+
+
+.nutrition h2 {
+    font-size: 60px;
+    color: rgb(120, 77, 77);
+    margin-bottom: 15px;
+    font-family: "h1Font";
+}
+
+
+.nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+
+.nutrition caption {
+    
+    text-align: left;
+    font-size: 25px;
+    color: #474646;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+
+.nutrition tr {
+    border-bottom: 1px solid #eee;
+}
+
+
+.nutrition td {
+    padding: 12px 5px;
+    font-size: 18px;
+    color: rgb(86, 52, 52);
+}
+
+
+.nutrition td:last-child {
+    font-weight: bold;
+    color: rgb(120, 77, 77);
+    
+}
+
+
+
